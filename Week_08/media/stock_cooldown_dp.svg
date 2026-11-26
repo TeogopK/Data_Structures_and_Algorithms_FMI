@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="560" height="480" fill="#fafafa"/>
+  <line x1="167.8" y1="204.1" x2="251.4" y2="126.5" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="307.8" y1="125.9" x2="391.4" y2="203.5" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="382" y1="230" x2="179" y2="230" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M268,67 C245,15 315,15 292,67" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M106,218 C50,195 50,265 106,242" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="280" cy="100" r="36" fill="#cfe3ff" stroke="#000" stroke-width="2.5"/>
+  <text x="280" y="100" font-size="17" font-weight="bold" text-anchor="middle" dominant-baseline="central">hold</text>
+  <circle cx="140" cy="230" r="36" fill="#fff" stroke="#000" stroke-width="2.5"/>
+  <text x="140" y="230" font-size="17" font-weight="bold" text-anchor="middle" dominant-baseline="central">rest</text>
+  <circle cx="420" cy="230" r="36" fill="#b9e6b0" stroke="#000" stroke-width="2.5"/>
+  <text x="420" y="230" font-size="17" font-weight="bold" text-anchor="middle" dominant-baseline="central">sold</text>
+  <text x="228" y="100" font-size="14" fill="#555" text-anchor="end" dominant-baseline="central">с акция</text>
+  <text x="140" y="284" font-size="14" fill="#555" text-anchor="middle" dominant-baseline="central">без акция</text>
+  <text x="420" y="284" font-size="14" fill="#555" text-anchor="middle" dominant-baseline="central">след продажба</text>
+  <text x="318" y="34" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="central">чакаме</text>
+  <text x="62" y="196" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">чакаме</text>
+  <text x="196" y="150" font-size="14" font-weight="bold" text-anchor="end" dominant-baseline="central">купуваме: −p</text>
+  <text x="364" y="150" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="central">продаваме: +p</text>
+  <text x="280" y="218" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">изчакваме 1 ден</text>
+  <rect x="160" y="312" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="185" y="329" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="210" y="312" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="235" y="329" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="260" y="312" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="285" y="329" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="310" y="312" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="335" y="329" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="360" y="312" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="385" y="329" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="150" y="329" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">prices</text>
+  <rect x="160" y="358" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="185" y="375" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">−1</text>
+  <rect x="210" y="358" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="235" y="375" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">−1</text>
+  <rect x="260" y="358" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="285" y="375" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">−1</text>
+  <rect x="310" y="358" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="335" y="375" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="360" y="358" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="385" y="375" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="150" y="375" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">hold</text>
+  <rect x="160" y="392" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="185" y="409" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">−∞</text>
+  <rect x="210" y="392" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="235" y="409" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="260" y="392" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="285" y="409" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="310" y="392" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="335" y="409" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">−1</text>
+  <rect x="360" y="392" width="50" height="34" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="385" y="409" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="150" y="409" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">sold</text>
+  <rect x="160" y="426" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="185" y="443" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="210" y="426" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="235" y="443" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="260" y="426" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="285" y="443" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="310" y="426" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="335" y="443" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="360" y="426" width="50" height="34" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="385" y="443" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="150" y="443" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">rest</text>
+  <text x="424" y="409" font-size="15" font-weight="bold" fill="#2e8b3a" text-anchor="start" dominant-baseline="central">← отговор = 3</text>
+</svg>

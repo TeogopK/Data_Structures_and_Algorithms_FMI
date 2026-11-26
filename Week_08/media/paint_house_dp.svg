@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="305" viewBox="0 0 560 305" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="560" height="305" fill="#fafafa"/>
+  <text x="144" y="20" font-size="17" font-weight="bold" text-anchor="middle" dominant-baseline="central">costs</text>
+  <text x="414" y="20" font-size="17" font-weight="bold" text-anchor="middle" dominant-baseline="central">dp</text>
+  <rect x="79" y="38" width="18" height="18" fill="#e74c3c" stroke="#000" stroke-width="1.5"/>
+  <rect x="135" y="38" width="18" height="18" fill="#3498db" stroke="#000" stroke-width="1.5"/>
+  <rect x="191" y="38" width="18" height="18" fill="#2ecc71" stroke="#000" stroke-width="1.5"/>
+  <text x="46" y="92" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="46" y="148" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="46" y="204" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="349" y="38" width="18" height="18" fill="#e74c3c" stroke="#000" stroke-width="1.5"/>
+  <rect x="405" y="38" width="18" height="18" fill="#3498db" stroke="#000" stroke-width="1.5"/>
+  <rect x="461" y="38" width="18" height="18" fill="#2ecc71" stroke="#000" stroke-width="1.5"/>
+  <text x="316" y="92" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="316" y="148" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="316" y="204" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="60" y="64" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="88" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">17</text>
+  <rect x="116" y="64" width="56" height="56" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="144" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="172" y="64" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="200" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">17</text>
+  <rect x="60" y="120" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="88" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">16</text>
+  <rect x="116" y="120" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="144" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">16</text>
+  <rect x="172" y="120" width="56" height="56" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="200" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect x="60" y="176" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="88" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+  <rect x="116" y="176" width="56" height="56" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="144" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="172" y="176" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="200" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">19</text>
+  <rect x="330" y="64" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="358" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">17</text>
+  <rect x="386" y="64" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="414" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="442" y="64" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="470" y="92" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">17</text>
+  <rect x="330" y="120" width="56" height="56" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="358" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">18</text>
+  <rect x="386" y="120" width="56" height="56" fill="#eeeeee" stroke="#000" stroke-width="2"/>
+  <text x="414" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">33</text>
+  <rect x="442" y="120" width="56" height="56" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="470" y="148" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">7</text>
+  <rect x="330" y="176" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="358" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">21</text>
+  <rect x="386" y="176" width="56" height="56" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="414" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">10</text>
+  <rect x="442" y="176" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="470" y="204" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">37</text>
+  <line x1="460.1" y1="157.9" x2="426.7" y2="191.3" stroke="#2e8b3a" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <line x1="367.9" y1="157.9" x2="401.3" y2="191.3" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <text x="280" y="258" font-size="16" text-anchor="middle" dominant-baseline="central">dp[i][c] = cost[i][c] + min(dp[i-1][c']),  c' ≠ c</text>
+  <text x="280" y="284" font-size="16" text-anchor="middle" dominant-baseline="central">10 = 3 + min(18, 7)</text>
+</svg>

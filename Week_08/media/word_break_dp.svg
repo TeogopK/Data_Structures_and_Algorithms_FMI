@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="290" viewBox="0 0 560 290" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="560" height="290" fill="#fafafa"/>
+  <text x="280" y="22" font-size="16" text-anchor="middle" dominant-baseline="central">речник = ["leet", "code"]</text>
+  <path d="M100,98 Q200,42 300,98" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <path d="M300,98 Q400,42 500,98" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="200" y="56" font-size="15" font-weight="bold" fill="#2d6cdf" text-anchor="middle" dominant-baseline="central">leet</text>
+  <text x="400" y="56" font-size="15" font-weight="bold" fill="#2d6cdf" text-anchor="middle" dominant-baseline="central">code</text>
+  <rect x="100" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="125" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">l</text>
+  <rect x="150" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="175" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">e</text>
+  <rect x="200" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="225" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">e</text>
+  <rect x="250" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="275" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">t</text>
+  <rect x="300" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="325" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">c</text>
+  <rect x="350" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="375" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">o</text>
+  <rect x="400" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="425" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <rect x="450" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="475" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">e</text>
+  <text x="90" y="120" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">s</text>
+  <line x1="100" y1="142" x2="100" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="80" y="170" width="40" height="36" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="100" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">T</text>
+  <text x="100" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <line x1="150" y1="142" x2="150" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="130" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="150" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="150" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <line x1="200" y1="142" x2="200" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="180" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="200" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="200" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <line x1="250" y1="142" x2="250" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="230" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="250" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="250" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <line x1="300" y1="142" x2="300" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="280" y="170" width="40" height="36" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="300" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">T</text>
+  <text x="300" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <line x1="350" y1="142" x2="350" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="330" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="350" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="350" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">5</text>
+  <line x1="400" y1="142" x2="400" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="380" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="400" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="400" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">6</text>
+  <line x1="450" y1="142" x2="450" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="430" y="170" width="40" height="36" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="450" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="450" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">7</text>
+  <line x1="500" y1="142" x2="500" y2="168" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="480" y="170" width="40" height="36" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="500" y="188" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">T</text>
+  <text x="500" y="220" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">8</text>
+  <text x="68" y="188" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">dp</text>
+  <text x="280" y="260" font-size="16" text-anchor="middle" dominant-baseline="central">dp[i] = T, ако dp[j] = T и s[j..i) е дума от речника</text>
+</svg>

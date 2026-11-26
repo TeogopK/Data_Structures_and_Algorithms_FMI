@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="305" viewBox="0 0 560 305" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="560" height="305" fill="#fafafa"/>
+  <line x1="140" y1="62" x2="420" y2="62" stroke="#000000" stroke-width="2"/>
+  <line x1="140" y1="62" x2="140" y2="70" stroke="#000000" stroke-width="2"/>
+  <line x1="420" y1="62" x2="420" y2="70" stroke="#000000" stroke-width="2"/>
+  <text x="280" y="49" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">dp[0][5] = 167</text>
+  <line x1="144" y1="108" x2="360" y2="108" stroke="#2d6cdf" stroke-width="2"/>
+  <line x1="144" y1="108" x2="144" y2="116" stroke="#2d6cdf" stroke-width="2"/>
+  <line x1="360" y1="108" x2="360" y2="116" stroke="#2d6cdf" stroke-width="2"/>
+  <text x="252" y="95" font-size="14" font-weight="bold" fill="#2d6cdf" text-anchor="middle" dominant-baseline="central">dp[0][4] = 159</text>
+  <line x1="368" y1="108" x2="416" y2="108" stroke="#2d6cdf" stroke-width="2"/>
+  <line x1="368" y1="108" x2="368" y2="116" stroke="#2d6cdf" stroke-width="2"/>
+  <line x1="416" y1="108" x2="416" y2="116" stroke="#2d6cdf" stroke-width="2"/>
+  <text x="392" y="95" font-size="14" font-weight="bold" fill="#2d6cdf" text-anchor="middle" dominant-baseline="central">dp[4][5] = 0</text>
+  <rect x="112" y="130" width="56" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="140" y="150" font-size="18" font-weight="bold" fill="#777" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="140" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="168" y="130" width="56" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="196" y="150" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="196" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="224" y="130" width="56" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="252" y="150" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="252" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="280" y="130" width="56" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="308" y="150" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="308" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="336" y="130" width="56" height="40" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="364" y="150" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">8</text>
+  <text x="364" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="392" y="130" width="56" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="420" y="150" font-size="18" font-weight="bold" fill="#777" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="420" y="184" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="102" y="150" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">nums</text>
+  <text x="280" y="222" font-size="15" text-anchor="middle" dominant-baseline="central">8 се пука последен: nums[0]·nums[4]·nums[5] = 1·8·1 = 8</text>
+  <text x="280" y="247" font-size="15" text-anchor="middle" dominant-baseline="central">dp[0][5] = 8 + dp[0][4] + dp[4][5] = 8 + 159 + 0 = 167</text>
+  <text x="280" y="282" font-size="14" text-anchor="middle" dominant-baseline="central">dp[l][r] = max(nums[l]·nums[k]·nums[r] + dp[l][k] + dp[k][r]),  l &lt; k &lt; r</text>
+</svg>

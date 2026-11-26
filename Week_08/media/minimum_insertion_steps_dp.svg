@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="285" viewBox="0 0 520 285" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="520" height="285" fill="#fafafa"/>
+  <rect x="170" y="40" width="50" height="40" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="195" y="60" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">m</text>
+  <rect x="220" y="40" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="60" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <rect x="270" y="40" width="50" height="40" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="295" y="60" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <rect x="320" y="40" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="60" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <rect x="370" y="40" width="50" height="40" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="395" y="60" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">m</text>
+  <text x="160" y="60" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">s</text>
+  <rect x="120" y="160" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">m</text>
+  <rect x="170" y="160" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <rect x="220" y="160" width="50" height="40" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="245" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <rect x="270" y="160" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <rect x="320" y="160" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <rect x="370" y="160" width="50" height="40" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="395" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <rect x="420" y="160" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="445" y="180" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">m</text>
+  <text x="110" y="180" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">палиндром</text>
+  <line x1="195" y1="82" x2="145" y2="156" stroke="#999999" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="245" y1="82" x2="195" y2="156" stroke="#999999" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="295" y1="82" x2="295" y2="156" stroke="#999999" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="345" y1="82" x2="345" y2="156" stroke="#999999" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="395" y1="82" x2="445" y2="156" stroke="#999999" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="295" y="232" font-size="16" text-anchor="middle" dominant-baseline="central">LPS(s) = 3  (m a m)</text>
+  <text x="295" y="258" font-size="16" text-anchor="middle" dominant-baseline="central">вмъквания = n − LPS(s) = 5 − 3 = 2</text>
+</svg>

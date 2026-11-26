@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="395" viewBox="0 0 460 395" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="460" height="395" fill="#fafafa"/>
+  <text x="90" y="40" font-size="14" fill="#999999" text-anchor="middle" dominant-baseline="central">l \ r</text>
+  <text x="145" y="30" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="145" y="50" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <text x="70" y="95" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="95" y="95" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <text x="195" y="30" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="195" y="50" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <text x="70" y="145" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="95" y="145" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <text x="245" y="30" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="245" y="50" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <text x="70" y="195" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="95" y="195" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+  <text x="295" y="30" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="295" y="50" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <text x="70" y="245" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="95" y="245" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+  <text x="345" y="30" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="345" y="50" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <text x="70" y="295" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="95" y="295" font-size="19" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+  <rect x="120" y="70" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="95" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="170" y="70" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="95" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="220" y="70" width="50" height="50" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="245" y="95" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="270" y="70" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="95" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="320" y="70" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="95" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="120" y="120" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="170" y="120" width="50" height="50" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="145" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="220" y="120" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="145" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="270" y="120" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="145" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="320" y="120" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="145" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="120" y="170" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="170" y="170" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="220" y="170" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="195" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="270" y="170" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="195" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="320" y="170" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="195" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="120" y="220" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="170" y="220" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="220" y="220" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="270" y="220" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="245" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <rect x="320" y="220" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="245" font-size="18" font-weight="bold" fill="#999" text-anchor="middle" dominant-baseline="central">F</text>
+  <rect x="120" y="270" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="170" y="270" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="220" y="270" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="270" y="270" width="50" height="50" fill="#eeeeee" stroke="#bbb" stroke-width="2"/>
+  <rect x="320" y="270" width="50" height="50" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="295" font-size="18" font-weight="bold" fill="#2e8b3a" text-anchor="middle" dominant-baseline="central">T</text>
+  <line x1="203.5" y1="136.5" x2="234.4" y2="105.6" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="230" y="342" font-size="16" text-anchor="middle" dominant-baseline="central">dp[l][r] = (s[l] = s[r])  и  dp[l+1][r-1]</text>
+  <text x="230" y="368" font-size="16" text-anchor="middle" dominant-baseline="central">отговор: най-дългото T → s[0..2] = "bab"</text>
+</svg>

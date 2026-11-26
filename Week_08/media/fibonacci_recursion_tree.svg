@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="470" viewBox="0 0 748 470" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect width="748" height="470" fill="#fafafa"/>
+
+  <!-- call -> recursive call -->
+  <g stroke="#000" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="99.5" y1="352.7" x2="76.5" y2="402.3"/>
+    <line x1="120.5" y1="352.7" x2="143.5" y2="402.3"/>
+    <line x1="160.4" y1="257.5" x2="125.6" y2="307.5"/>
+    <line x1="191.6" y1="257.5" x2="226.4" y2="307.5"/>
+    <line x1="363.5" y1="257.7" x2="340.5" y2="307.3"/>
+    <line x1="384.5" y1="257.7" x2="407.5" y2="307.3"/>
+    <line x1="252" y1="162.1" x2="199" y2="212.9"/>
+    <line x1="298" y1="162.1" x2="351" y2="212.9"/>
+    <line x1="539.5" y1="257.7" x2="516.5" y2="307.3"/>
+    <line x1="560.5" y1="257.7" x2="583.5" y2="307.3"/>
+    <line x1="600.4" y1="162.5" x2="565.6" y2="212.5"/>
+    <line x1="631.6" y1="162.5" x2="666.4" y2="212.5"/>
+    <line x1="407" y1="66.5" x2="313.5" y2="118.5"/>
+    <line x1="484" y1="66.5" x2="577.5" y2="118.5"/>
+  </g>
+
+  <!-- fib(3) is highlighted: it is computed twice -->
+  <g fill="#fff" stroke="#000" stroke-width="4">
+    <rect x="409.5" y="25" width="72" height="40" rx="20"/>
+    <rect x="239" y="120" width="72" height="40" rx="20"/>
+    <rect x="580" y="120" width="72" height="40" rx="20" fill="#ffe08a"/>
+    <rect x="140" y="215" width="72" height="40" rx="20" fill="#ffe08a"/>
+    <rect x="338" y="215" width="72" height="40" rx="20"/>
+    <rect x="514" y="215" width="72" height="40" rx="20"/>
+    <rect x="646" y="215" width="72" height="40" rx="20"/>
+    <rect x="74" y="310" width="72" height="40" rx="20"/>
+    <rect x="206" y="310" width="72" height="40" rx="20"/>
+    <rect x="294" y="310" width="72" height="40" rx="20"/>
+    <rect x="382" y="310" width="72" height="40" rx="20"/>
+    <rect x="470" y="310" width="72" height="40" rx="20"/>
+    <rect x="558" y="310" width="72" height="40" rx="20"/>
+    <rect x="30" y="405" width="72" height="40" rx="20"/>
+    <rect x="118" y="405" width="72" height="40" rx="20"/>
+  </g>
+
+  <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <text x="445.5" y="45">fib(5)</text>
+    <text x="275" y="140">fib(4)</text>
+    <text x="616" y="140">fib(3)</text>
+    <text x="176" y="235">fib(3)</text>
+    <text x="374" y="235">fib(2)</text>
+    <text x="550" y="235">fib(2)</text>
+    <text x="682" y="235">fib(1)</text>
+    <text x="110" y="330">fib(2)</text>
+    <text x="242" y="330">fib(1)</text>
+    <text x="330" y="330">fib(1)</text>
+    <text x="418" y="330">fib(0)</text>
+    <text x="506" y="330">fib(1)</text>
+    <text x="594" y="330">fib(0)</text>
+    <text x="66" y="425">fib(1)</text>
+    <text x="154" y="425">fib(0)</text>
+  </g>
+</svg>

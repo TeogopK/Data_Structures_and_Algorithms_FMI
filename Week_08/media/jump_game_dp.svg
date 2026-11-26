@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="450" viewBox="0 0 500 450" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="500" height="450" fill="#fafafa"/>
+  <path d="M149,93 Q195,25 241,93" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <path d="M199,93 Q273,1 347,93" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <path d="M249,93 Q267,49 285,93" fill="none" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <path d="M299,93 Q317,49 335,93" fill="none" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <rect x="120" y="95" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="115" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="170" y="95" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="115" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="220" y="95" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="115" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="270" y="95" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="115" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="320" y="95" width="50" height="40" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="345" y="115" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="110" y="115" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">nums</text>
+  <text x="145" y="149" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="195" y="149" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="245" y="149" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="295" y="149" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="345" y="149" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="120" y="165" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="185" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="170" y="165" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="185" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="220" y="165" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="185" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="270" y="165" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="185" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="320" y="165" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="345" y="185" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">8</text>
+  <text x="110" y="185" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">maxReach</text>
+  <text x="390" y="115" font-size="20" font-weight="bold" fill="#2e8b3a" text-anchor="start" dominant-baseline="central">true</text>
+  <path d="M149,298 Q223,206 297,298" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <path d="M199,298 Q245,230 291,298" fill="none" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <path d="M249,298 Q267,254 285,298" fill="none" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <rect x="120" y="300" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="320" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="170" y="300" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="320" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="220" y="300" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="320" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="270" y="300" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="320" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="320" y="300" width="50" height="40" fill="#f5b7b1" stroke="#000" stroke-width="2"/>
+  <text x="345" y="320" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="110" y="320" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">nums</text>
+  <text x="145" y="354" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="195" y="354" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="245" y="354" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="295" y="354" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="345" y="354" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect x="120" y="370" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="145" y="390" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="170" y="370" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="195" y="390" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="220" y="370" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="245" y="390" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="270" y="370" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="295" y="390" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="320" y="370" width="50" height="40" fill="#f5b7b1" stroke="#000" stroke-width="2"/>
+  <text x="345" y="390" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">✗</text>
+  <text x="110" y="390" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">maxReach</text>
+  <text x="390" y="320" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="start" dominant-baseline="central">false</text>
+  <text x="250" y="432" font-size="17" text-anchor="middle" dominant-baseline="central">maxReach = max(maxReach, i + nums[i])</text>
+</svg>

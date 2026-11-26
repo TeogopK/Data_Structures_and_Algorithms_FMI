@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="480" height="300" fill="#fafafa"/>
+  <text x="280" y="20" font-size="14" fill="#999999" text-anchor="middle" dominant-baseline="central">сума</text>
+  <text x="155" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="205" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="255" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="305" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="355" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="405" y="46" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="118" y="80" font-size="15" text-anchor="end" dominant-baseline="central">—</text>
+  <rect x="130" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="155" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="180" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="205" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="230" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="255" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="280" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="305" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="330" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="355" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="380" y="60" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="405" y="80" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="118" y="120" font-size="15" text-anchor="end" dominant-baseline="central">монета 1</text>
+  <rect x="130" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="155" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="180" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="205" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="230" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="255" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="280" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="305" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="330" y="100" width="50" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="355" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="380" y="100" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="405" y="120" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="118" y="160" font-size="15" text-anchor="end" dominant-baseline="central">монета 2</text>
+  <rect x="130" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="155" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="180" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="205" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="230" y="140" width="50" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="255" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="280" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="305" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="330" y="140" width="50" height="40" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="355" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="380" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="405" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="118" y="200" font-size="15" text-anchor="end" dominant-baseline="central">монета 5</text>
+  <rect x="130" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="155" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="180" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="205" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="230" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="255" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="280" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="305" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="330" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="355" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="380" y="180" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="405" y="200" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <line x1="355" y1="130" x2="355" y2="148" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <line x1="265" y1="172" x2="343" y2="172" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="240" y="255" font-size="16" text-anchor="middle" dominant-baseline="central">dp[i][s] = dp[i-1][s] + dp[i][s - монета]</text>
+  <text x="240" y="281" font-size="16" text-anchor="middle" dominant-baseline="central">3 = 1 + 2</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="270" viewBox="0 0 460 270" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="460" height="270" fill="#fafafa"/>
+  <rect x="118" y="25" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="146" y="53" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="174" y="25" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="202" y="53" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="230" y="25" width="56" height="56" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="258" y="53" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="286" y="25" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="314" y="53" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="118" y="81" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="146" y="109" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="174" y="81" width="56" height="56" fill="#555555" stroke="#000" stroke-width="2"/>
+  <text x="202" y="109" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="230" y="81" width="56" height="56" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="258" y="109" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="286" y="81" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="314" y="109" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="118" y="137" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="146" y="165" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="174" y="137" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="202" y="165" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="230" y="137" width="56" height="56" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="258" y="165" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="286" y="137" width="56" height="56" fill="#b9e6b0" stroke="#000" stroke-width="2"/>
+  <text x="314" y="165" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+  <line x1="258" y1="67" x2="258" y2="93" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <line x1="216" y1="109" x2="242" y2="109" stroke="#999999" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow-gray)"/>
+  <text x="230" y="220" font-size="16" text-anchor="middle" dominant-baseline="central">препятствие: dp[i][j] = 0</text>
+  <text x="230" y="246" font-size="16" text-anchor="middle" dominant-baseline="central">иначе: dp[i][j] = dp[i-1][j] + dp[i][j-1]</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="260" viewBox="0 0 690 260" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#999999"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b3a"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2d6cdf"/>
+    </marker>
+  </defs>
+  <rect width="690" height="260" fill="#fafafa"/>
+  <text x="60" y="32" font-size="16" text-anchor="start" dominant-baseline="central">монети:</text>
+  <circle cx="138" cy="32" r="13" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="138" y="32" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <circle cx="170" cy="32" r="13" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="170" y="32" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <circle cx="202" cy="32" r="13" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="202" y="32" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect x="60" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="85" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="110" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="135" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="160" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="185" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="210" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="235" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="260" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="285" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="310" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="335" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect x="360" y="140" width="50" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="385" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="410" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="435" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="460" y="140" width="50" height="40" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="485" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="510" y="140" width="50" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="535" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect x="560" y="140" width="50" height="40" fill="#cfe3ff" stroke="#000" stroke-width="2"/>
+  <text x="585" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect x="610" y="140" width="50" height="40" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="635" y="160" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="50" y="160" font-size="17" font-weight="bold" text-anchor="end" dominant-baseline="central">dp</text>
+  <text x="85" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">0</text>
+  <text x="135" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="185" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="235" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="285" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="335" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="385" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="435" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">7</text>
+  <text x="485" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">8</text>
+  <text x="535" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">9</text>
+  <text x="585" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">10</text>
+  <text x="635" y="194" font-size="13" fill="#c0392b" text-anchor="middle" dominant-baseline="central">11</text>
+  <path d="M585,138 Q602,106 619,138" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <circle cx="602" cy="122" r="11" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="602" y="122" font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M535,138 Q585,58 635,138" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <circle cx="585" cy="98" r="11" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="585" y="98" font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M385,138 Q517.5,6 650,138" fill="none" stroke="#2d6cdf" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <circle cx="517.5" cy="72" r="11" fill="#f4d03f" stroke="#000" stroke-width="2"/>
+  <text x="517.5" y="72" font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="345" y="236" font-size="17" text-anchor="middle" dominant-baseline="central">dp[i] = 1 + min(dp[i-1], dp[i-2], dp[i-5])</text>
+</svg>
