@@ -323,6 +323,8 @@ def uniquePaths(m, n):
 		- [Target Sum](https://leetcode.com/problems/target-sum/) - Medium <details><summary>Идея</summary><img width="500" alt="Target Sum DP" src="media/target_sum_dp.svg" /></details>
 - [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) (от лекции) <details><summary>Идея</summary><img width="450" alt="Longest Increasing Subsequence DP" src="media/longest_increasing_subsequence_dp.svg" /></details>
 
+[Решения](./Solutions/README.md)
+
 # Бонус
 
 ## Бонус задачи
