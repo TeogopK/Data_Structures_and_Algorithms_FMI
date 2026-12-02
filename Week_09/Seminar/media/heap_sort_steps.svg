@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="640" viewBox="0 0 700 640" font-family="Arial, Helvetica, sans-serif">
+  <rect width="700" height="640" fill="#fafafa"/>
+
+  <!-- array indices -->
+  <g font-size="14" fill="#999999" text-anchor="middle" dominant-baseline="central">
+    <text x="298" y="28">0</text>
+    <text x="354" y="28">1</text>
+    <text x="410" y="28">2</text>
+    <text x="466" y="28">3</text>
+    <text x="522" y="28">4</text>
+    <text x="578" y="28">5</text>
+    <text x="634" y="28">6</text>
+  </g>
+
+  <!-- ===== 1. buildHeap ===== -->
+  <text x="30" y="56" font-size="17" font-weight="bold" dominant-baseline="central">1. buildHeap – O(n)</text>
+  <text x="215" y="56" font-size="14" fill="#666666" dominant-baseline="central">siftDown(i) приема индекс в масива, не стойност</text>
+
+  <g transform="translate(0,72)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">начало</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36"/>
+      <rect x="606" y="0" width="56" height="36"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">1</text><text x="354" y="18">3</text><text x="410" y="18">2</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">7</text><text x="634" y="18">4</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,118)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">siftDown(i = 2)</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="606" y="0" width="56" height="36"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">1</text><text x="354" y="18">3</text><text x="410" y="18">7</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">2</text><text x="634" y="18">4</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,164)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">siftDown(i = 1) – без промяна</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36"/>
+      <rect x="606" y="0" width="56" height="36"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">1</text><text x="354" y="18">3</text><text x="410" y="18">7</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">2</text><text x="634" y="18">4</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,210)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">siftDown(i = 0) → max heap</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36"/>
+      <rect x="606" y="0" width="56" height="36" fill="#ffe08a"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">7</text><text x="354" y="18">3</text><text x="410" y="18">4</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">2</text><text x="634" y="18">1</text>
+    </g>
+  </g>
+
+  <!-- ===== 2. extraction ===== -->
+  <text x="30" y="276" font-size="17" font-weight="bold" dominant-baseline="central">2. Извличане – O(n log n)</text>
+  <text x="30" y="298" font-size="14" fill="#666666" dominant-baseline="central">на всяка стъпка: swap(arr[0], arr[i]), после siftDown(arr, 0, i)</text>
+
+  <g transform="translate(0,314)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 6</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="606" y="0" width="56" height="36" fill="#b9e7b0"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">4</text><text x="354" y="18">3</text><text x="410" y="18">2</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">1</text><text x="634" y="18">7</text>
+    </g>
+    <line x1="606" y1="-6" x2="606" y2="42" stroke="#c0392b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(0,360)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 5</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="382" y="0" width="56" height="36"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="606" y="0" width="56" height="36" fill="#b9e7b0"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">3</text><text x="354" y="18">1</text><text x="410" y="18">2</text><text x="466" y="18">1</text><text x="522" y="18">0</text><text x="578" y="18">4</text><text x="634" y="18">7</text>
+    </g>
+    <line x1="550" y1="-6" x2="550" y2="42" stroke="#c0392b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(0,406)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 4</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="550" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="606" y="0" width="56" height="36" fill="#b9e7b0"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">2</text><text x="354" y="18">1</text><text x="410" y="18">0</text><text x="466" y="18">1</text><text x="522" y="18">3</text><text x="578" y="18">4</text><text x="634" y="18">7</text>
+    </g>
+    <line x1="494" y1="-6" x2="494" y2="42" stroke="#c0392b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(0,452)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 3</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36"/>
+      <rect x="438" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="494" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="550" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="606" y="0" width="56" height="36" fill="#b9e7b0"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">1</text><text x="354" y="18">1</text><text x="410" y="18">0</text><text x="466" y="18">2</text><text x="522" y="18">3</text><text x="578" y="18">4</text><text x="634" y="18">7</text>
+    </g>
+    <line x1="438" y1="-6" x2="438" y2="42" stroke="#c0392b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(0,498)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 2</text>
+    <g stroke="#000" stroke-width="2" fill="#fff">
+      <rect x="270" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="326" y="0" width="56" height="36" fill="#ffe08a"/>
+      <rect x="382" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="438" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="494" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="550" y="0" width="56" height="36" fill="#b9e7b0"/>
+      <rect x="606" y="0" width="56" height="36" fill="#b9e7b0"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">1</text><text x="354" y="18">0</text><text x="410" y="18">1</text><text x="466" y="18">2</text><text x="522" y="18">3</text><text x="578" y="18">4</text><text x="634" y="18">7</text>
+    </g>
+    <line x1="382" y1="-6" x2="382" y2="42" stroke="#c0392b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(0,544)">
+    <text x="40" y="18" font-size="15" dominant-baseline="central">i = 1 → сортиран</text>
+    <g stroke="#000" stroke-width="2" fill="#b9e7b0">
+      <rect x="270" y="0" width="56" height="36"/>
+      <rect x="326" y="0" width="56" height="36"/>
+      <rect x="382" y="0" width="56" height="36"/>
+      <rect x="438" y="0" width="56" height="36"/>
+      <rect x="494" y="0" width="56" height="36"/>
+      <rect x="550" y="0" width="56" height="36"/>
+      <rect x="606" y="0" width="56" height="36"/>
+    </g>
+    <g font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+      <text x="298" y="18">0</text><text x="354" y="18">1</text><text x="410" y="18">1</text><text x="466" y="18">2</text><text x="522" y="18">3</text><text x="578" y="18">4</text><text x="634" y="18">7</text>
+    </g>
+  </g>
+
+  <!-- legend -->
+  <g font-size="14" dominant-baseline="central">
+    <rect x="30" y="604" width="22" height="22" fill="#ffe08a" stroke="#000" stroke-width="1.5"/>
+    <text x="60" y="615">разместени в стъпката</text>
+    <rect x="240" y="604" width="22" height="22" fill="#b9e7b0" stroke="#000" stroke-width="1.5"/>
+    <text x="270" y="615">на финалната си позиция</text>
+    <line x1="470" y1="602" x2="470" y2="628" stroke="#c0392b" stroke-width="4"/>
+    <text x="482" y="615">край на heap-а (size = i)</text>
+  </g>
+</svg>
