@@ -1,3 +1,6 @@
+# https://leetcode.com/problems/heaters/
+
+
 class Solution:
     def findRadius(self, houses: List[int], heaters: List[int]) -> int:
         n = len(houses)
@@ -15,7 +18,9 @@ class Solution:
             elif index == m:
                 nearest_heater_distance = house - heaters[-1]
             else:
-                nearest_heater_distance = min(heaters[index] - house, house - heaters[index - 1])
+                nearest_heater_distance = min(
+                    heaters[index] - house, house - heaters[index - 1]
+                )
 
             ans = max(ans, nearest_heater_distance)
 
@@ -31,7 +36,10 @@ class Solution:
         for house in houses:
             # print(house, i_heater, heaters[i_heater] - n <= house <= heaters[i_heater] + n)
 
-            while i_heater < len(heaters) and not heaters[i_heater] - n <= house <= heaters[i_heater] + n:
+            while (
+                i_heater < len(heaters)
+                and not heaters[i_heater] - n <= house <= heaters[i_heater] + n
+            ):
                 i_heater += 1
 
             if i_heater == len(heaters):

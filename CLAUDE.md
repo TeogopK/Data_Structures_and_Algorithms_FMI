@@ -62,7 +62,7 @@ Exams/
 - **Multi-topic weeks:** replace the difficulty buckets with one PascalCase folder per topic, matching the topic grouping in the seminar README (`Week_05`: `Queue/`, `Stack/`, `MonotonicStack/`, `SlidingWindow/`, `Bonus/`; `Week_06`: `Fundamental/`, `TreeTasks/`, `MapSet/`, `Bonus/`). A topic may have sub-topic folders (`Fundamental/Traversals/`). `Solutions/README.md` then uses `## <Topic>` (and `### <Subtopic>`) sections instead of `## Easy` / `## Medium` / …, with entries linking `./<Topic>/<ProblemName>`.
 
 ### Practicum
-- `Practicum/Python/`: `README.md` is `# Задачи` + list of `- [Title](url)` (optionally ` - Easy/Medium/Hard`); solution files are named exactly after the LeetCode title with spaces (`Merge Intervals.py`, `Sqrt(x).py`), may hold several `class Solution` variants separated by comments.
+- `Practicum/Python/`: `README.md` is `# Задачи` + list of `- [Title](url)` (optionally ` - Easy/Medium/Hard`); solution files are named after the problem title in PascalCase, ASCII only, no spaces (`MergeIntervals.py`, `Sqrtx.py`, `ReverseLinkedList2.py`; Bulgarian HackerRank titles are translated to English: `BrothersFight.py` for "Братски бой"). First line is a `# <task url>` comment, then a blank line; files are formatted with black. A file may hold several `class Solution` variants separated by comments.
 - `Practicum/C++/README.md`: `## Практикум №N по Структури от данни и алгоритми`, then `## Задачи в час` and further task sections.
 
 ### Exams

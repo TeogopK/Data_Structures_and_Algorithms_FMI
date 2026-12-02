@@ -7,7 +7,7 @@
 
 ## Практикум
 
-- [Контролно 1]() - ?
+- [Контролно 1](./Practicum/Exam_01/README.md) - 28.11.2026
 - [Контролно 2]() - ?
 
 ## [Архив от минали години](https://github.com/TeogopK/Data_Structures_and_Algorithms_FMI/tree/2025-2026/Exams)

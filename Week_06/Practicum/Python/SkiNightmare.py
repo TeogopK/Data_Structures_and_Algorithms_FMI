@@ -1,3 +1,5 @@
+# https://www.hackerrank.com/contests/sda-hw-6-2022/challenges/vertical-sums/problem
+
 N = int(input())
 
 nodes = []
