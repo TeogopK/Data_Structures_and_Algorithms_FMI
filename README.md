@@ -13,6 +13,7 @@
 | 07  | [Хеш таблици](Week_07/Seminar) | [АД](Week_07/Practicum/Python) \ [СИ](Week_07/Practicum/C++) |   |  |
 | 08  | [Динамично програмиране](Week_08/Seminar) | [АД](Week_08/Practicum/Python) \ [СИ](Week_08/Practicum/C++) |   |  |
 | 09  | [Двоична пирамида и приоритетна опашка](Week_09/Seminar) | [АД](Week_09/Practicum/Python) \ [СИ](Week_09/Practicum/C++) |   |  |
+| 10  | [Свободна програма](Week_10/Seminar) |  |   |  |
 
 ## Материали от минали години
 

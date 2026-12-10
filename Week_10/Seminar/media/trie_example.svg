@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="500" viewBox="0 0 520 500" font-family="Arial, Helvetica, sans-serif">
+  <rect width="520" height="500" fill="#fafafa"/>
+
+  <text x="260" y="26" font-size="16" text-anchor="middle" dominant-baseline="central">Думи: "cat", "car", "dog", "doge"</text>
+
+  <!-- edges -->
+  <g stroke="#000" stroke-width="3">
+    <line x1="260" y1="70" x2="160" y2="150"/>
+    <line x1="260" y1="70" x2="360" y2="150"/>
+    <line x1="160" y1="150" x2="160" y2="230"/>
+    <line x1="360" y1="150" x2="360" y2="230"/>
+    <line x1="160" y1="230" x2="110" y2="310"/>
+    <line x1="160" y1="230" x2="210" y2="310"/>
+    <line x1="360" y1="230" x2="360" y2="310"/>
+    <line x1="360" y1="310" x2="360" y2="390"/>
+  </g>
+
+  <!-- nodes: yellow = end of word -->
+  <g stroke="#000" stroke-width="3" fill="#fff">
+    <circle cx="260" cy="70" r="24"/>
+    <circle cx="160" cy="150" r="24"/>
+    <circle cx="360" cy="150" r="24"/>
+    <circle cx="160" cy="230" r="24"/>
+    <circle cx="360" cy="230" r="24"/>
+    <circle cx="110" cy="310" r="24" fill="#ffe08a"/>
+    <circle cx="210" cy="310" r="24" fill="#ffe08a"/>
+    <circle cx="360" cy="310" r="24" fill="#ffe08a"/>
+    <circle cx="360" cy="390" r="24" fill="#ffe08a"/>
+  </g>
+  <g font-size="20" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <text x="160" y="150">c</text>
+    <text x="360" y="150">d</text>
+    <text x="160" y="230">a</text>
+    <text x="360" y="230">o</text>
+    <text x="110" y="310">t</text>
+    <text x="210" y="310">r</text>
+    <text x="360" y="310">g</text>
+    <text x="360" y="390">e</text>
+  </g>
+
+  <!-- root label -->
+  <text x="296" y="70" font-size="15" fill="#999999" text-anchor="start" dominant-baseline="central">root (празен)</text>
+
+  <!-- words ending at each marked node -->
+  <g font-size="15" fill="#c0392b" dominant-baseline="central">
+    <text x="110" y="352" text-anchor="middle">"cat"</text>
+    <text x="210" y="352" text-anchor="middle">"car"</text>
+    <text x="396" y="310" text-anchor="start">"dog"</text>
+    <text x="360" y="432" text-anchor="middle">"doge"</text>
+  </g>
+
+  <!-- legend -->
+  <circle cx="210" cy="472" r="10" fill="#ffe08a" stroke="#000" stroke-width="2"/>
+  <text x="228" y="472" font-size="15" text-anchor="start" dominant-baseline="central">край на дума</text>
+</svg>
