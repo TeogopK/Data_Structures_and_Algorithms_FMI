@@ -138,7 +138,7 @@ sum(1, 3) = prefix[3] - prefix[0] = 10 - 3 = 7
 
 **Визуализация:**
 
-![Trie с думите cat, car, dog, doge](media/trie_example.svg)
+<img width="350" alt="Trie с думите cat, car, dog, doge" src="media/trie_example.svg">
 
 **Предимства:**
 
