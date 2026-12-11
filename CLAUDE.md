@@ -30,6 +30,7 @@ Week_NN/
 │   │   ├── Hard/<ProblemName>/
 │   │   └── Bonus/<ProblemName>/
 │   ├── media/                  # images used by the README (never GitHub-hosted links)
+│   ├── drawings/               # class whiteboard .excalidraw files + README; linked under the README's table of contents
 │   └── <topic folders>         # e.g. all_sorts/, Implementations/, Examples/
 ├── Practicum/
 │   ├── Python/                 # README.md task list + "<LeetCode Title>.py" solutions
