@@ -238,6 +238,8 @@ class TrieNode:
 
 # Бонус
 
+- [Introduction за графи от миналата година](https://github.com/TeogopK/Data_Structures_and_Algorithms_FMI/blob/2025-2026/Week_11/Seminar/README.md)
+
 ## Бонус задачи
 
 - [Stream of Characters](https://leetcode.com/problems/stream-of-characters/) - Hard
