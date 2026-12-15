@@ -138,3 +138,4 @@ void add(int k, int x) {
 ## Задачи
 - [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/description/)
 - [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
+- [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/description/)
