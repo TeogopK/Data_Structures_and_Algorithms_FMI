@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/range-sum-of-bst/
 
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -17,4 +18,8 @@ class Solution:
         if root.val > high:
             return self.rangeSumBST(root.left, low, high)
 
-        return root.val + self.rangeSumBST(root.left, low, high) + self.rangeSumBST(root.right, low, high)
+        return (
+            root.val
+            + self.rangeSumBST(root.left, low, high)
+            + self.rangeSumBST(root.right, low, high)
+        )

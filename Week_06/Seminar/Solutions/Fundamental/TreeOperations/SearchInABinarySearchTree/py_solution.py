@@ -7,6 +7,7 @@
 #         self.left = left
 #         self.right = right
 
+
 def search(current, val):
     if current is None or current.val == val:
         return current
@@ -15,6 +16,7 @@ def search(current, val):
         return search(current.left, val)
 
     return search(current.right, val)
+
 
 class Solution:
     def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:

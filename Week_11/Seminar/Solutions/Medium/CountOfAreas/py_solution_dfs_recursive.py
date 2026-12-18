@@ -3,7 +3,9 @@
 """Solution using DFS with recursion."""
 
 import sys
+
 sys.setrecursionlimit(int(1e5))
+
 
 def dfs(current, visited, graph):
     for neighbor in graph[current]:
@@ -22,21 +24,22 @@ def count_areas(graph):
 
         visited.add(vertex)
         dfs(vertex, visited, graph)
-        
+
         count += 1
 
     return count
+
 
 Q = int(input())
 
 for _ in range(Q):
     N, T = map(int, input().split())
     graph = {v: set() for v in range(N)}
-    
+
     for _ in range(T):
         x, y = map(int, input().split())
-        
+
         graph[x].add(y)
         graph[y].add(x)
-        
-    print(count_areas(graph), end=' ')
+
+    print(count_areas(graph), end=" ")

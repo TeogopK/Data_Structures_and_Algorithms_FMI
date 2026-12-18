@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/maximum-average-subarray-i/
 
+
 class Solution:
     def findMaxAverage(self, nums: List[int], k: int) -> float:
         ans = current_sum = sum(nums[:k])

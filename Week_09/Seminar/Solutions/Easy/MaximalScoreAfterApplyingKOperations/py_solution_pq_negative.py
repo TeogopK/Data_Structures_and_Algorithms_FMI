@@ -1,7 +1,9 @@
 # https://leetcode.com/problems/maximal-score-after-applying-k-operations/
 
 """Keep the largest in Max Heap by adding the numbers as negative"""
+
 from queue import PriorityQueue
+
 
 class Solution:
     def maxKelements(self, nums: List[int], k: int) -> int:

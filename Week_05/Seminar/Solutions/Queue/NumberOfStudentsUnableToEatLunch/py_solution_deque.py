@@ -2,6 +2,7 @@
 
 from collections import deque
 
+
 class Solution:
     def countStudents(self, students: List[int], sandwiches: List[int]) -> int:
         q = deque(students)
@@ -17,6 +18,5 @@ class Solution:
                     return i
 
             q.popleft()
-        
-        return 0      
-            
+
+        return 0

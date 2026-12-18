@@ -30,7 +30,9 @@ class Solution:
 
         return current
 
-    def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
+    def getIntersectionNode(
+        self, headA: ListNode, headB: ListNode
+    ) -> Optional[ListNode]:
         lenA = self.get_len(headA)
         lenB = self.get_len(headB)
 

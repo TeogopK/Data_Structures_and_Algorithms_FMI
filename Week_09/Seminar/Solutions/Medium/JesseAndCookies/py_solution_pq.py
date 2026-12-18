@@ -14,9 +14,9 @@ while not pq.empty() and pq.queue[0] < K:
     if pq.qsize() == 1:
         operations = -1
         break
-    
+
     x, y = pq.get(), pq.get()
-    pq.put(x + 2*y)
+    pq.put(x + 2 * y)
     operations += 1
-    
+
 print(operations)

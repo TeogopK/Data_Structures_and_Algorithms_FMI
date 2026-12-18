@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/possible-bipartition/
 
+
 class Solution:
     # mark every node with color
     # we can use only two colors for separation => red and blue => boolean True/False

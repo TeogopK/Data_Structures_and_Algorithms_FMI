@@ -2,6 +2,7 @@
 
 from collections import deque
 
+
 def bfs(starting_vertex, visited, graph):
     q = deque([starting_vertex])
     visited.add(starting_vertex)
@@ -13,6 +14,7 @@ def bfs(starting_vertex, visited, graph):
             if neighbor not in visited:
                 visited.add(neighbor)
                 q.append(neighbor)
+
 
 def count_areas(graph):
     count = 0
@@ -26,16 +28,17 @@ def count_areas(graph):
 
     return count
 
+
 Q = int(input())
 
 for _ in range(Q):
     N, T = map(int, input().split())
     graph = {v: set() for v in range(N)}
-    
+
     for _ in range(T):
         x, y = map(int, input().split())
-        
+
         graph[x].add(y)
         graph[y].add(x)
-        
-    print(count_areas(graph), end=' ')
+
+    print(count_areas(graph), end=" ")

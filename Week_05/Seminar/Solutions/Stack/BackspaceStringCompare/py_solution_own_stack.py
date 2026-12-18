@@ -2,6 +2,7 @@
 
 """Solution with example implementation of stack"""
 
+
 class Node:
     def __init__(self, data=0, next_=None):
         self.data = data
@@ -10,9 +11,9 @@ class Node:
 
 class Stack:
     def __init__(self):
-        self.top = None 
+        self.top = None
         self.size = 0
-    
+
     def push(self, data):
         new_node = Node(data)
         self.size += 1
@@ -25,18 +26,18 @@ class Stack:
 
     def pop(self):
         if self.top:
-            self.top = self.top.next_ 
+            self.top = self.top.next_
             self.size -= 1
 
     def peek(self):
         if self.top:
             return self.top.data
-        
+
     def print_stack(self):
         current = self.top
 
         while current:
-            print(current.data, end=' ')
+            print(current.data, end=" ")
             current = current.next_
 
         print()
@@ -47,18 +48,18 @@ class Stack:
     def __eq__(self, stack):
         if self.size != stack.size:
             return False
-            
+
         left = self.top
         right = stack.top
 
         while left and right:
             if left.data != right.data:
                 return False
-            
+
             left = left.next_
             right = right.next_
-            
-        return True 
+
+        return True
 
 
 class Solution:
@@ -66,11 +67,11 @@ class Solution:
         stack = Stack()
 
         for el in text:
-            if el != '#':
+            if el != "#":
                 stack.push(el)
             elif not stack.is_empty():
-                stack.pop()             
-            
+                stack.pop()
+
         return stack
 
     def backspaceCompare(self, s: str, t: str) -> bool:
@@ -78,4 +79,3 @@ class Solution:
         t_stack = self.fill_stack(t)
 
         return s_stack == t_stack
-            

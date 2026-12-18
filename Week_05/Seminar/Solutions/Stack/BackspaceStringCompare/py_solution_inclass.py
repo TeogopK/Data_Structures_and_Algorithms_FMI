@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/backspace-string-compare/
 
+
 def process_backspace(s):
     stack_ = []
 

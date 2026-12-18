@@ -15,7 +15,7 @@ d[0] = 0
 
 for i, el in enumerate(arr):
     current_sum += el
-    
+
     if current_sum in d:
         length = i - d[current_sum]
         longest = max(length, longest)

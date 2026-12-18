@@ -7,7 +7,8 @@
 #         self.next = None
 
 """Same idea as jumping over 1 square, but now jumping over two.
-Any speed of the fast pointer works, but it is not asymptotically faster - still O(N)."""
+Any speed of the fast pointer works, but it is not asymptotically faster - still O(N).
+"""
 
 
 class Solution:

@@ -1,11 +1,12 @@
 # https://leetcode.com/problems/count-number-of-bad-pairs/
 
+
 class Solution:
     def countBadPairs(self, nums: List[int]) -> int:
         N = len(nums)
         all_pairs = N * (N - 1) // 2
         good_pairs = 0
-        
+
         d = {}
 
         for i, num in enumerate(nums):

@@ -9,11 +9,12 @@
 
 from collections import deque
 
+
 class Solution:
     def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:
         if not root:
             return []
-        
+
         result = []
         q = deque([root])
 
@@ -29,8 +30,7 @@ class Solution:
                     q.append(current.left)
                 if current.right:
                     q.append(current.right)
-            
+
             result.append(level_nums)
 
         return result
-                

@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/number-of-provinces/
 
+
 class Solution:
     def dfs(self, current, visited, is_connected):
         visited.add(current)

@@ -3,7 +3,9 @@
 """Solution using DFS with recursion - a subtree with even size is cut off."""
 
 import sys
+
 sys.setrecursionlimit(int(1e5))
+
 
 def dfs(current, visited, graph, cuts):
     visited.add(current)
@@ -18,6 +20,7 @@ def dfs(current, visited, graph, cuts):
         return 0
 
     return children
+
 
 N, M = map(int, input().split())
 graph = {v: set() for v in range(1, N + 1)}

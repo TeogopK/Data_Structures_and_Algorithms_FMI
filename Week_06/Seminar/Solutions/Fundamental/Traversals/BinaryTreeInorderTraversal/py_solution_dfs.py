@@ -7,15 +7,15 @@
 #         self.left = left
 #         self.right = right
 
+
 class Solution:
     def dfs(self, root, result):
         if root:
             self.dfs(root.left, result)
             result.append(root.val)
             self.dfs(root.right, result)
-        
+
         return result
 
     def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
         return self.dfs(root, [])
-    

@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/binary-tree-inorder-traversal/
 
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -14,7 +15,7 @@ class Solution:
 
         while stack or current:
             if current:
-                stack.append(current) 
+                stack.append(current)
                 current = current.left
             else:
                 current = stack.pop()

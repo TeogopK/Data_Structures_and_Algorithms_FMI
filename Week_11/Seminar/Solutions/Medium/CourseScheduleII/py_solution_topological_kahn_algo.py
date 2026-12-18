@@ -2,6 +2,7 @@
 
 from collections import deque
 
+
 class Solution:
     def topological_bfs(self, graph):
         in_degree = {v: 0 for v in graph}

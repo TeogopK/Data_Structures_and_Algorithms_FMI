@@ -2,16 +2,17 @@
 
 from collections import deque
 
+
 class Solution:
     def fill_stack(self, text):
         stack = deque()
 
         for el in text:
-            if el != '#':
+            if el != "#":
                 stack.append(el)
-            elif stack: # len(stack) != 0
-                stack.pop()             
-            
+            elif stack:  # len(stack) != 0
+                stack.pop()
+
         return stack
 
     def backspaceCompare(self, s: str, t: str) -> bool:

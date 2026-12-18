@@ -15,7 +15,9 @@ class Solution:
             if (index, s) in memo:
                 return memo[(index, s)]
 
-            memo[(index, s)] = eq_sum(index - 1, s - nums[index]) or eq_sum(index - 1, s)
+            memo[(index, s)] = eq_sum(index - 1, s - nums[index]) or eq_sum(
+                index - 1, s
+            )
             return memo[(index, s)]
 
         # is there a subset with sum total_sum / 2?

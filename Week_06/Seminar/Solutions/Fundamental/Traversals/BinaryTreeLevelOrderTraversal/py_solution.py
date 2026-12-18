@@ -9,6 +9,7 @@
 
 from queue import Queue
 
+
 def bfs(root):
     return_lst = []
     q = Queue()
@@ -19,18 +20,19 @@ def bfs(root):
         lst = []
         while not q.empty():
             front = q.get()
-            
+
             if front.left is not None:
                 q_copy.put(front.left)
             if front.right is not None:
                 q_copy.put(front.right)
-            
+
             lst.append(front.val)
-        
+
         q = q_copy
         return_lst.append(lst)
 
     return return_lst
+
 
 class Solution:
     def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:

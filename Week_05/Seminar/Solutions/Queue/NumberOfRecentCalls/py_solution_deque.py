@@ -2,6 +2,7 @@
 
 from collections import deque
 
+
 class RecentCounter:
     _PING_RANGE = 3000
 

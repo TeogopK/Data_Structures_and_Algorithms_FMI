@@ -7,11 +7,13 @@
 #         self.left = left
 #         self.right = right
 
+
 def dfs(current):
     if current is None:
         return 0
 
     return 1 + max(dfs(current.left), dfs(current.right))
+
 
 class Solution:
     def maxDepth(self, root: Optional[TreeNode]) -> int:

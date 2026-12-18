@@ -8,6 +8,7 @@ class Node:
         self.neighbors = neighbors if neighbors is not None else []
 """
 
+
 class Solution:
     # cloned: old node -> its copy (the node object is hashable)
     def dfs(self, current, cloned):
@@ -22,7 +23,7 @@ class Solution:
 
         return new_node
 
-    def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
+    def cloneGraph(self, node: Optional["Node"]) -> Optional["Node"]:
         if not node:
             return node
 

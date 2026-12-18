@@ -26,6 +26,7 @@ def answer_queries(root, queries, n):
 
     # x е наследник на y, ако entry[y] < entry[x] и exit[x] < exit[y]
     return [
-        entry[ancestor] < entry[descendant] and exit_time[descendant] < exit_time[ancestor]
+        entry[ancestor] < entry[descendant]
+        and exit_time[descendant] < exit_time[ancestor]
         for descendant, ancestor in queries
     ]

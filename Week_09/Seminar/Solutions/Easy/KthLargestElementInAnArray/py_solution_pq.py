@@ -2,6 +2,7 @@
 
 from queue import PriorityQueue
 
+
 class Solution:
     def findKthLargest(self, nums: List[int], k: int) -> int:
         pq = PriorityQueue()

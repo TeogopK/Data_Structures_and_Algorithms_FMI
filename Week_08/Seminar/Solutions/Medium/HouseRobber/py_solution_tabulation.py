@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/house-robber/
 
+
 class Solution:
     def rob(self, nums: List[int]) -> int:
         ans = [0 for _ in nums] + [0, 0]

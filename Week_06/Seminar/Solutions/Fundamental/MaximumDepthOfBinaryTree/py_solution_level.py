@@ -7,11 +7,12 @@
 #         self.left = left
 #         self.right = right
 
+
 class Solution:
-    def dfs(self, root, level = 0):
+    def dfs(self, root, level=0):
         if not root:
             return level
-        
+
         L = self.dfs(root.left, level + 1)
         R = self.dfs(root.right, level + 1)
 

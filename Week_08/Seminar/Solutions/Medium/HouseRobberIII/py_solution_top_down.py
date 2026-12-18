@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/house-robber-iii/
 
+
 class Solution:
     def rob(self, root: Optional[TreeNode]) -> int:
         memo = {}

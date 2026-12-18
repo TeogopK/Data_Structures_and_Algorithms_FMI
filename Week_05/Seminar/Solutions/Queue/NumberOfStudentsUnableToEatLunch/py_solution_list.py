@@ -1,6 +1,8 @@
 # https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/
 
 """List method pop(0) is O(N)"""
+
+
 class Solution:
     def countStudents(self, students: List[int], sandwiches: List[int]) -> int:
         count_denied = 0

@@ -1,14 +1,17 @@
 # https://leetcode.com/problems/maximal-score-after-applying-k-operations/
 
 """Defining a new comparison method"""
+
 from queue import PriorityQueue
 
-class MaxElement():
+
+class MaxElement:
     def __init__(self, value):
         self.value = value
-    
+
     def __lt__(self, other):
         return self.value > other.value
+
 
 class Solution:
     def maxKelements(self, nums: List[int], k: int) -> int:

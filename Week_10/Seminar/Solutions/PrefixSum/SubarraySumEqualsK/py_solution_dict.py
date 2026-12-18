@@ -8,7 +8,9 @@ Searches [-4, *0, *7, 5, *7, 8, *12, **14]
 
 Solutions [3, 4], [7], [7, -2, 2], [2, 1, 4], [-2, 2, 1, 4, 2], [1, 4, 2]
 """
+
 from collections import defaultdict
+
 
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:

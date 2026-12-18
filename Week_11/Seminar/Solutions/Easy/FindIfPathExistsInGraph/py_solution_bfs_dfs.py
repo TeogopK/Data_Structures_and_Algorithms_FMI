@@ -2,6 +2,7 @@
 
 from collections import deque
 
+
 class Solution:
     def dfs(self, current, destination, visited, graph):
         if current == destination:
@@ -33,7 +34,9 @@ class Solution:
 
         return False
 
-    def validPath(self, n: int, edges: List[List[int]], source: int, destination: int) -> bool:
+    def validPath(
+        self, n: int, edges: List[List[int]], source: int, destination: int
+    ) -> bool:
         graph = {v: set() for v in range(n)}
 
         for x, y in edges:

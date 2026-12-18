@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/number-of-recent-calls/
 
+
 class RecentCounter:
 
     def __init__(self):

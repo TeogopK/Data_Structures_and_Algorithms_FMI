@@ -9,6 +9,7 @@
 
 from collections import deque
 
+
 class Solution:
     def check_symmetric(self, queue):
         d = deque(queue)
@@ -24,13 +25,13 @@ class Solution:
             else:
                 if left != right:
                     return False
-        
+
         return True
 
     def isSymmetric(self, root: Optional[TreeNode]) -> bool:
         if not root:
             return True
-        
+
         q = deque([root.left, root.right])
         while q:
             if not self.check_symmetric(q):
@@ -43,6 +44,5 @@ class Solution:
                 if current:
                     q.append(current.left)
                     q.append(current.right)
-                
+
         return True
-       

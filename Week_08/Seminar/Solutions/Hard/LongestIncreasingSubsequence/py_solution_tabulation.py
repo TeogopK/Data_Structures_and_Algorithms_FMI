@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/longest-increasing-subsequence/
 
+
 class Solution:
     def lengthOfLIS(self, nums) -> int:
         dp = [1 for _ in nums]

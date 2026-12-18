@@ -1,5 +1,6 @@
 # https://leetcode.com/problems/all-paths-from-source-to-target/
 
+
 class Solution:
     def dfs(self, current_node, end_node, path, visited, all_paths, graph):
         for neighbor in graph[current_node]:
