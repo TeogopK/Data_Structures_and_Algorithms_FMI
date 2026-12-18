@@ -2,4 +2,7 @@
 
 За да разгледате ресурса, сваляте файла, отваряте сайта <https://excalidraw.com/> и drag and drop файла
 
-**Python-only версия:** [graphs_bfs_dfs_toposort_python.excalidraw](graphs_bfs_dfs_toposort_python.excalidraw) - същата дъска, но с Python код вместо C++.
+Дъската е в два варианта с едно и също съдържание, които се различават само по езика на кода:
+
+- [graphs_bfs_dfs_toposort.excalidraw](graphs_bfs_dfs_toposort.excalidraw) - C++
+- [graphs_bfs_dfs_toposort_python.excalidraw](graphs_bfs_dfs_toposort_python.excalidraw) - Python
