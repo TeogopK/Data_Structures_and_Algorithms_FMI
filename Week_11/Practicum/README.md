@@ -112,6 +112,63 @@ while (!st.empty()) {
 ### Примерна реализация
 
 ```cpp
+// тука графа е зададен със списък на съседи
+bool check_bipartiteness(vector<vector<int>>& graph) 
+{
+	// броя върхове в графа (номерирани са от 0 до N - 1)
+	int N = graph.size();
+
+	// създаваме vector който ще съдържа "цветовете" на върховете 
+	// (-1 означава че не сме задали на този връх цвят все още)
+	// двата "цвята" на графа ще са 0 и 1, тях можем лесно да сменяме с XOR
+	// (1 ^ 1 == 0; 0 ^ 1 == 1)
+	vector<int> colors(N, -1);
+
+	for (int i = 0; i < N; i++) 
+	{
+		// вече сме оцветили този връх
+		if (colors[i] != -1) continue;
+
+		// ако не можем да осъществим оцветяването връщаме невярно
+		if (!Color(i, 0, graph, colors)) 
+		{
+			return false;
+		}
+	}
+
+	// ако е възможно всички върхове да оцветим коректно връщаме вярно
+	return true;
+}
+
+// спомагетелна функция коямо обхожда графа чрез DFS и оцветява върховете
+bool Color(int curr_node, int curr_color, vector<vector<int>>& graph, vector<int>& colors) 
+{
+	// ако вече сме срещали този връх проверяваме дали той е цвета който очакваме
+	if (colors[curr_node] != -1) 
+	{
+		return colors[curr_node] == curr_color;
+	}
+
+	// оцветяваме текущия връх
+	colors[curr_node] = curr_color;
+
+	// сменяме цвета
+	int next_color = curr_color ^ 1;
+
+	for (int i = 0; i < graph[curr_node].size(); i++) 
+	{
+		int next_node = graph[curr_node][i];
+		
+		// ако сме срещнали грешка по-нататък в оцветяването връщаме грешка
+		if (!Color(next_node, next_color, graph, colors)) 
+		{
+			return false;
+		}
+	}
+
+	// не сме срещнали грешка в оцветяването по-нататък и връщаме успех
+	return true;
+}
 
 ```
 
