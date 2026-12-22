@@ -127,7 +127,35 @@ while (!st.empty()) {
 ### Примерна реализация
 
 ```cpp
-
+class Solution {
+    bool dfs(int curr, int colour, const vector<vector<int>>& graph, std::vector<int>& coloured){
+        if(coloured[curr] != colour){
+            if(coloured[curr] == -1){
+                coloured[curr] = colour;
+                for(int next : graph[curr]){
+                    if(!dfs(next,1 - colour, graph, coloured)) return false;
+                }
+            }
+            else{
+                return false;
+            }
+        }
+        return true;
+    }
+public:
+    bool isBipartite(vector<vector<int>>& graph) {
+        std::vector<int> coloured(graph.size(), -1);
+        int colour = 0;
+        bool isBipartite = false;
+        for(int i = 0; i < graph.size(); i++){
+            if(coloured[i] == -1){
+                isBipartite = dfs(i, colour, graph, coloured);
+            }
+            if(!isBipartite) return false;
+        }
+        return isBipartite;
+    }
+};
 ```
 
 ### Защо алгоритъмът работи?
