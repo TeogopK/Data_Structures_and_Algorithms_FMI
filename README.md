@@ -14,7 +14,8 @@
 | 08  | [Динамично програмиране](Week_08/Seminar) | [АД](Week_08/Practicum/Python) \ [СИ](Week_08/Practicum/C++) |   |  |
 | 09  | [Двоична пирамида и приоритетна опашка](Week_09/Seminar) | [АД](Week_09/Practicum/Python) \ [СИ](Week_09/Practicum/C++) |   |  |
 | 10  | [Свободна програма](Week_10/Seminar) | [СИ](Week_10/Practicum/C++) |   |  |
-| 11  | [Графи](Week_11/Seminar) |  |   |  |
+| 11  | [Графи](Week_11/Seminar) | [СИ](Week_11/Practicum/C++) |   |  |
+| 12  | [Най-кратък път в граф](Week_12/Seminar) |  |   |  |
 
 ## Материали от минали години
 
