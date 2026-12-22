@@ -1,0 +1,20 @@
+class Solution {
+    bool dfs(int curr, const vector<vector<int>>& rooms, std::vector<bool>& visited){
+        if(!visited[curr]){
+            visited[curr] = true;
+            for(int next:rooms[curr]){
+                if(dfs(next,rooms,visited)) return true;
+            }
+        }
+        return false;
+    }
+public:
+    bool canVisitAllRooms(vector<vector<int>>& rooms) {
+        std::vector<bool> visited(rooms.size(), false);
+        dfs(0,rooms,visited);
+        for(const auto& res:visited){
+            if(!res) return false;
+        }
+        return true;
+    }
+};
