@@ -127,7 +127,30 @@ while (!st.empty()) {
 ### Примерна реализация
 
 ```cpp
-
+    void color(vector<vector<int>>& graph, int i, int currentColor, std::vector<int>& A){
+        if(A[i] !=0) return;
+        A[i] = currentColor;
+        for(int j = 0 ; j< graph[i].size();j++){
+            color(graph,graph[i][j],-currentColor,A);
+        }
+    }
+    bool check(const vector<vector<int>>& graph, const std::vector<int>& A){
+        for(int i = 0 ; i<graph.size();i++){
+            for(int j = 0; j<graph[i].size();j++){
+                if(A[i] == A[graph[i][j]]){
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+    bool isBipartite(vector<vector<int>>& graph) {
+        std::vector<int> A(graph.size());
+        for(int i = 0 ; i <graph.size();i++){
+            color(graph,i,1,A);
+        }
+        return check(graph,A);
+    }
 ```
 
 ### Защо алгоритъмът работи?
