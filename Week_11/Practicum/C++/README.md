@@ -3,11 +3,11 @@
 ## BFS в матрица - Преговор
 
 ```c++
-// Алгоритмична схема за bfs в матрица
+// Алгоритмична схема за BFS в матрица
 
-// Ако искаме да възстановим и пътя, по който сме стигнали
-// В случая ако стойностите ни бяха само цели числа, щяхме да ползваме vector<int>parent
-unordered_map<pair<int,int>, pair<int,int>> parent;
+// Ако искаме да възстановим и пътя, по който сме стигнали.
+// Ако стойностите ни бяха само цели числа, щяхме да ползваме vector<int> parent.
+unordered_map<pair<int, int>, pair<int, int>> parent;
 
 int start, end; // начални координати в матрицата
 parent[{start, end}] = {-1, -1}
@@ -15,23 +15,34 @@ parent[{start, end}] = {-1, -1}
 int bfs(vector<vector<int>>& grid) {
     int rows = grid.size();
     int cols = grid[0].size();
-    vector<vector<int>>directions = {{0,1}, {0, -1}, {1, 0}, {-1, 0}}; // това е ако може да се движим само в 4 съседни клетки
-    queue<pair<int, int>>q;
-    vector<vector<bool>>visited(rows, vector<bool>(cols, false)); // ако е възможно може да модифицираме входната матрица
+
+    // Ако може да се движим само в 4-те съседни клетки
+    vector<vector<int>> directions = {{0, 1}, {0, -1}, {1, 0}, {-1, 0}};
+
+    queue<pair<int, int>> q;
+    // Ако е възможно, може да модифицираме входната матрица вместо да пазим visited
+    vector<vector<bool>> visited(rows, vector<bool>(cols, false));
+
+    // При multi-source BFS тук вкарваме в опашката всички начални позиции и обновяваме visited
     visited[start][end] = true;
-    q.push({start, end}); // ако е multisource bfs задачата, тук в опашката вкарваме всички начални позиции, update visited
+    q.push({start, end});
+
     int level = 0;
     while (!q.empty()) {
         size_t currentSize = q.size();
         for (auto i = 0; i < currentSize; i++) {
             int currentI = q.front().first;
             int currentJ = q.front().second;
-            if (condition) return level; // намерили сме целевата клетка
+            if (condition) {
+                return level; // намерили сме целевата клетка
+            }
+
             q.pop();
+
             for (const auto& direction : directions) {
                 int newI = currentI + direction[0];
                 int newJ = currentJ + direction[1];
-                if ( newI >= 0 && newI < rows && newJ >= 0 && newJ < cols && !visited[newI][newJ] && condition) {
+                if (newI >= 0 && newI < rows && newJ >= 0 && newJ < cols && !visited[newI][newJ] && condition) {
                     visited[newI][newJ] = true;
                     parent[{newI, newJ}] = {currentI, currentJ};
                     q.push({newI, newJ});
@@ -40,11 +51,14 @@ int bfs(vector<vector<int>>& grid) {
         }
         level++;
     }
-    return -1 // или нещо подобно зависи от условието какво се случва, ако не намерим търсена клетка
+
+    // Или нещо подобно - зависи от условието какво се случва, ако не намерим търсената клетка
+    return -1;
 }
-// Възстановяване на пътя: Да речем, че целевата клетка е с координати x, y
-// понеже възстановяваме пътя в обратен ред, то ще трябва да го ривърснем
-// Зависи от задачата, може да не искаме координатите, а стойностите в тези клетки
+
+// Възстановяване на пътя: да речем, че целевата клетка е с координати x, y.
+// Понеже възстановяваме пътя в обратен ред, ще трябва да го ривърснем.
+// Зависи от задачата - може да не искаме координатите, а стойностите в тези клетки.
 stack<pair<int, int>> st;
 pair<int, int> curr = {x, y};
 st.push(curr);
@@ -52,8 +66,9 @@ while (curr != {-1, -1}) {
     st.push(curr);
     curr = parent[curr];
 }
+
 while (!st.empty()) {
-    cout<< st.top().first << " " << st.top().second << "\n";
+    cout << st.top().first << " " << st.top().second << "\n";
     st.pop();
 }
 ```
@@ -182,17 +197,21 @@ bool Color(int curr_node, int curr_color, vector<vector<int>>& graph, vector<int
 
 В противен случай успешно сме намерили валидно двуделно оцветяване и можем да заключим, че графът е двуделен.
 
-
 ## Задачи в час
 
 ### DFS
+
 - [**Keys and Rooms**](https://leetcode.com/problems/keys-and-rooms/description/)
 - [**Find The Safe States**](https://leetcode.com/problems/find-eventual-safe-states/description/)
 - [**Bipartite**](https://leetcode.com/problems/is-graph-bipartite/description/)
+
 ### BFS
+
 - [**Shortest Path In Binary Matrix**](https://leetcode.com/problems/shortest-path-in-binary-matrix/description/)
 - [**Nearest Exit From Entrance In Maze**](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/description/)
 - [**Minimum Knight Moves**](https://leetcode.com/problems/minimum-knight-moves/description/)
 - [**Message route**](https://cses.fi/ckvo8q5wh/task/1667)
+
 ## Олимпиада
+
 - [**112**](https://arena.infosbg.com/#/catalog/175/problem/100415)
